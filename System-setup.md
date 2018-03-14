@@ -1,0 +1,1 @@
+Montage is distributed as an Elasticsearch plugin.
