@@ -2,4 +2,4 @@
 * [System setup](https://github.com/shahcompbio/montage/wiki/System-setup)
     * [Requirements](https://github.com/shahcompbio/montage/wiki/System-setup#require)
     * [Starting Elasticsearch](https://github.com/shahcompbio/montage/wiki/System-setup#startingES)
-    * [Building and installing the Montage Elasticsearch plugin](https://github.com/shahcompbio/montage/wiki/System-setup#buildingES)
+    * [Building and installing the Montage plugin](https://github.com/shahcompbio/montage/wiki/System-setup#buildingES)
