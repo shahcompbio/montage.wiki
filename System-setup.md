@@ -1,5 +1,6 @@
 Montage is a web application that uses an Elasticsearch backend and is deployed as an Elasticsearch plugin. 
- 
+
+<a name="require"></a> 
 ## Requirements:
 
 * **[Elasticsearch 2.4.x](https://www.elastic.co/downloads/past-releases)** - We recommend [Elasticsearch 2.4.6](https://www.elastic.co/downloads/past-releases/elasticsearch-2-4-6); Montage is not currently compatible with Elasticsearch 5+
@@ -42,8 +43,8 @@ You will see a response like this:
 ```
 
 <a name="buildingES"></a>
-## 2. Building and installing the Montage Elasticsearch plugin
-
+## 2. Building and installing the Montage plugin
+Montage is deployed as an [Elasticsearch plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/2.4/index.html).
 1. Ensure the configuration is consistent with your system:
     * The `elasticsearch.version` value under properties in the `pom.xml` file need to match your version of Elasticsearch (i.e. use the `version.number` obtained from running `curl 'http://localhost:9200/?pretty'`).
     * The `elasticsearch.version` and `java.version` values in the `plugin-descriptor.properties` file need to match your Elasticsearch and Java versions (Java version can be determined by running `java -version` and only the `$major.$minor.$patch` portion of the version string should be used, i.e. "1.7.0", not "1.7.0_79")
