@@ -32,7 +32,7 @@ You will see a response like this:
   "name" : "Tom Foster",
   "cluster_name" : "elasticsearch",
   "version" : {
-  "number" : “2.4.5”,
+  "number" : “2.4.6”,
   "build_hash" : "72cd1f1a3eee09505e036106146dc1949dc5dc87",
   "build_timestamp" : "2017-04-24T16:18:17Z",
   "build_snapshot" : false,
@@ -46,25 +46,26 @@ You will see a response like this:
 ## 2. Building and installing the Montage plugin
 Montage is deployed as an [Elasticsearch plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/2.4/index.html).
 1. Ensure the configuration is consistent with your system:
-    * The `elasticsearch.version` value under properties in the `pom.xml` file need to match your version of Elasticsearch (i.e. use the `version.number` obtained from running `curl 'http://localhost:9200/?pretty'`).
-    * The `elasticsearch.version` and `java.version` values in the `plugin-descriptor.properties` file need to match your Elasticsearch and Java versions (Java version can be determined by running `java -version` and only the `$major.$minor.$patch` portion of the version string should be used, i.e. "1.7.0", not "1.7.0_79")
+    * The `elasticsearch.version` value under properties in the `plugin/pom.xml` file need to match your version of Elasticsearch (i.e. use the `version.number` obtained from running `curl 'http://localhost:9200/?pretty'`).
+    * The `elasticsearch.version` and `java.version` values in the `plugin/plugin-descriptor.properties` file need to match your Elasticsearch and Java versions (Java version can be determined by running `java -version` and only the `$major.$minor.$patch` portion of the version string should be used, i.e. "1.7.0", not "1.7.0_79")
 1. Install the Elasticsearch [mapper-size](https://www.elastic.co/guide/en/elasticsearch/plugins/2.4/mapper-size.html) plugin:
+    * Terminate the Elasticsearch process, if it is running.
     ```
     <ES_INSTALL_DIR>/bin/plugin install mapper-size
     ```
-    You should then see mapper-size in the list of installed plugins:
+    * You should then see mapper-size in the list of installed plugins:
     ```
     <ES_INSTALL_DIR>/bin/plugin list
     ```
 1. Build the Montage plugin:
     ```
-    cd <MONTAGE_REPO_DIR>
+    cd <MONTAGE_REPO_DIR>/plugin/
     
     # minify css/js files
-    java -jar yuicompressor-2.4.8.jar -o <MONTAGE_REPO_DIR>/_site/css/main.min.css  <MONTAGE_REPO_DIR>/_site/css/main.css
-    java -jar yuicompressor-2.4.8.jar -o <MONTAGE_REPO_DIR>/_site/js/config.min.js  <MONTAGE_REPO_DIR>/_site/js/config.js
-    ls <MONTAGE_REPO_DIR>/_site/js/esv*.js | grep -v 'min.js' | xargs java -jar yuicompressor-2.4.8.jar -o '.js$:.min.js'
-    ls <MONTAGE_REPO_DIR>/_site/js/views/esv.*.js | grep -v 'min.js' | xargs java -jar yuicompressor-2.4.8.jar -o '.js$:.min.js'
+    java -jar yuicompressor-2.4.8.jar -o _site/css/main.min.css _site/css/main.css
+    java -jar yuicompressor-2.4.8.jar -o _site/js/config.min.js  _site/js/config.js
+    ls _site/js/esv*.js | grep -v 'min.js' | xargs java -jar yuicompressor-2.4.8.jar -o '.js$:.min.js'
+    ls _site/js/views/esv.*.js | grep -v 'min.js' | xargs java -jar yuicompressor-2.4.8.jar -o '.js$:.min.js'
     
     mvn clean package
     ```
@@ -76,7 +77,7 @@ Montage is deployed as an [Elasticsearch plugin](https://www.elastic.co/guide/en
     ```
     * Install the newly build version
     ```
-    <ES_INSTALL_DIR>/bin/plugin install file://<MONTAGE_REPO_DIR>/target/releases/genomic-plugin-0.1-SNAPSHOT.zip
+    <ES_INSTALL_DIR>/bin/plugin install file://<MONTAGE_REPO_DIR>/plugin/target/releases/genomic-plugin-1.0.zip
     ```
     * You should then see genomic-plugin in the list of installed plugins:
     ```
@@ -84,3 +85,5 @@ Montage is deployed as an [Elasticsearch plugin](https://www.elastic.co/guide/en
     ```
 1. Restart Elasticsearch as described above in [Starting Elasticsearch](#startingES).
     * You should be able to access the plugin in a browser at `http://localhost:9200/_plugin/genomic-plugin/`
+    * You now need to load and configure data to use the interface.
+
