@@ -4,4 +4,10 @@
     * [Starting Elasticsearch](https://github.com/shahcompbio/montage/wiki/System-setup#startingES)
     * [Building and installing the Montage plugin](https://github.com/shahcompbio/montage/wiki/System-setup#buildingES)
     * [Starting Kibana](https://github.com/shahcompbio/montage/wiki/System-setup#startingKibana)
+* [Loading data](https://github.com/shahcompbio/montage/wiki/Loading-data)
+    * [Input data files](https://github.com/shahcompbio/montage/wiki/Loading-data#inputData)
+    * [Input YAML files](https://github.com/shahcompbio/montage/wiki/Loading-data#inputYaml)
+    * [Input sample metadata file](https://github.com/shahcompbio/montage/wiki/Loading-data#inputSamples)
+    * [Running the Python loading scripts](https://github.com/shahcompbio/montage/wiki/Loading-data#runningScripts)
+    * [Configuring data in Montage](https://github.com/shahcompbio/montage/wiki/Loading-data#configData)
 
