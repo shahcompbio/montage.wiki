@@ -1,1 +1,3 @@
-Montage is a visualization platform for single cell genomics data.
+## Overview
+
+Montage is a visualization platform for single cell genomics data. It enables researchers to build collections of both standard and custom views of single cell genome copy number data and associated quality metrics. To facilitate exploration, all views are linked such that a selection in one view is reflected in all others. It also enables interactive data filtering and the ability to change a plot's axes dynamically. The frontend is built in JavaScript using [D3.js](https://d3js.org/) for visualization and an [Elasticsearch](https://www.elastic.co/products/elasticsearch) backend enables fast querying and aggregation over millions of data points.
