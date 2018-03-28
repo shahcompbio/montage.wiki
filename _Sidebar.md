@@ -10,4 +10,12 @@
     * [Input sample metadata file](https://github.com/shahcompbio/montage/wiki/Loading-data#inputSamples)
     * [Running the Python loading scripts](https://github.com/shahcompbio/montage/wiki/Loading-data#runningScripts)
     * [Configuring data in Montage](https://github.com/shahcompbio/montage/wiki/Loading-data#configData)
+* [The Montage interface](https://github.com/shahcompbio/montage/wiki/The-Montage-interface)
+    * [Creating Visualizations](https://github.com/shahcompbio/montage/wiki/The-Montage-interface#creatingViews)
+    * [Visualization Types](https://github.com/shahcompbio/montage/wiki/The-Montage-interface#viewTypes)
+    * [Component View - Editing + Adding Data, Filters, and Views](https://github.com/shahcompbio/montage/wiki/The-Montage-interface#componentView)
+    * [Facades](https://github.com/shahcompbio/montage/wiki/The-Montage-interface#facades)
+    * [Creating + applying dashboard templates](https://github.com/shahcompbio/montage/wiki/The-Montage-interface#templates)
+    * [Sharing a dashboard](https://github.com/shahcompbio/montage/wiki/The-Montage-interface#sharing)
+
 
