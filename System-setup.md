@@ -85,7 +85,7 @@ Montage is deployed as an [Elasticsearch plugin](https://www.elastic.co/guide/en
     ```
     * Install the newly build version
     ```
-    <ES_INSTALL_DIR>/bin/plugin install file://<MONTAGE_REPO_DIR>/plugin/target/releases/genomic-plugin-1.0.zip
+    <ES_INSTALL_DIR>/bin/plugin install file:///<MONTAGE_REPO_DIR>/plugin/target/releases/genomic-plugin-1.0.zip
     ```
     * You should then see genomic-plugin in the list of installed plugins:
     ```
