@@ -1,4 +1,3 @@
-# Montage Acknowledgements
 
 ## Authors
 
