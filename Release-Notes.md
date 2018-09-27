@@ -1,3 +1,3 @@
 **Montage v0.1**
 
-* First release! Yay!
+* This is the first release of montage.
