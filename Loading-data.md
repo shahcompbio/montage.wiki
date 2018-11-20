@@ -1,7 +1,9 @@
 <a name="loadingData"></a>
 <a name="inputData"></a>
 ## 1. Input data files
-Montage currently works with three data files for single cell genomes. All are CSV files with column names specified in the first row (see **sample_data** directory for examples):
+Montage currently works with three data files for single cell genomes. They can be individual CSV files, or one large h5 file with the three data files.
+
+All data files require column names specified in the first row (see **sample_data** directory for examples):
 
 1. **Single cell quality control (QC) data**: 
     Each row corresponds to a single cell and each column corresponds to a cell attribute.
